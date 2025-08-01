@@ -1,12 +1,76 @@
-# React + Vite
+#  Online Library System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple online library system built with **React** and **Redux**.
 
-Currently, two official plugins are available:
+##  Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Home Page**
+  - Welcome message and categories (Fiction, Non-Fiction, Sci-Fi, etc.)
+  - Popular books listing
+  - Navigation bar for easy routing
 
-## Expanding the ESLint configuration
+- **Browse Books Page**
+  - View books filtered by category
+  - Dynamic routing using `/books/:category`
+  - Search functionality (title or author)
+  - "View Details" for each book
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Book Details Page**
+  - Displays book title, author, description, and rating
+  - Link to return to  books page
+
+- **Add Book Page**
+  - Form to add a new book
+  - Redux for state management
+  - Redirect to books page after submission
+  - Form validation included
+
+- **404 Page**
+  - Handles undefined routes
+  - Includes link back to Home
+
+- **Dummy Data**
+    - Books dummy data in utils folder
+
+## 🛠️ Tech Stack
+
+- React
+- React Router DOM
+- Redux Toolkit
+- Tailwind CSS 
+- Vite 
+
+##  Project Structure
+|src-
+├── components/
+│   ├── Navbar.jsx
+│   ├── BookCard.jsx
+│   ├── Home.jsx
+│   ├── BrowseBooks.jsx
+│   ├── BookDetails.jsx
+│   ├── AddBook.jsx
+│   ├── NotFound.jsx
+├── utils/
+│   ├── store.js
+    ├── book.js
+│   └── booksSlice.js
+├── App.jsx
+└── main.jsx
+
+
+##  Installation & Setup
+
+1. **Clone the repo**
+
+```bash
+git clone https://github.com/Majid0899/book_store.git
+cd book_store
+
+npm install
+
+npm run dev
+
+http://localhost:5173
+
+
+
